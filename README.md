@@ -36,6 +36,12 @@ The original English v1.0 PDF and DOI are on [Zenodo](https://doi.org/10.5281/ze
 
 The eight translated summaries were prepared with AI assistance and checked against the English source to the best of our ability. They have not been certified by native speakers or professional translators. If any wording differs, the English v1.0 PDF on Zenodo is authoritative.
 
+## Companion research — DigiBacSpores
+
+[DigiBacSpores: Minimum Sufficient Informational Representation, Dormancy and Authorised Reconstitution of Artificial Life](digibacspores/README.md) · Published 30 November 2026 · [DOI 10.5281/zenodo.24698394](https://doi.org/10.5281/zenodo.24698394).
+
+This is a distinct preprint, version 1.0, all rights reserved. The original DigiBac hypothesis and its CC BY 4.0 licence remain unchanged. See also the [SYNTAVA research programme](https://github.com/SirJohnBasu/syntava-cube-publication).
+
 ## Research status
 
 **No digital bacterium is claimed to exist. No observation presented in the publication establishes such an entity. The work proposes a falsifiable hypothesis and terminology for future research.**
